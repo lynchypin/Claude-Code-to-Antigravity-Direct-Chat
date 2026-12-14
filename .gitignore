@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+# Never commit Antigravity binaries, conversation data or hand-off notes
+agy
+agy.exe
+*.db
+*.db-wal
+*.db-shm
+agy-bridge/
+handoff/
+imports.json
+.env
